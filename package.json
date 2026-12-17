@@ -1,0 +1,30 @@
+{
+  "name": "@local/dsh-swarm-presets",
+  "version": "1.0.0",
+  "description": "Two DeepSeek Harness agent presets (Standard/PTC + Swarm) that add a prompt for aggressive parallel fan-out.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KNtnx/dsh-swarm-presets.git"
+  },
+  "homepage": "https://github.com/KNtnx/dsh-swarm-presets#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

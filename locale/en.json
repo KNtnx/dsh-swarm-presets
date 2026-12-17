@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Swarm presets",
+    "description": "Adds two mode presets, Standard (Swarm) and PTC (Swarm), based on the built-in Standard and PTC modes. The only change is the persona prompt: ignore token cost, start as many parallel workers as possible (subagents, forked agents, workflows, Agent Teams), keep the swarm busy with follow-up work, and complete tasks in parallel. No tools are added."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Swarm 预设",
+    "description": "新增两个模式预设：标准模式（Swarm）与 PTC 模式（Swarm），分别基于内置的标准模式与 PTC 模式。唯一改动是人格提示：不用在意 token 消耗，尽量多开 swarm（子代理、fork 子代理、workflow、Agent Teams），不要让 swarm 停下工作，多并行完成任务。不增加任何工具。"
+  }
+}

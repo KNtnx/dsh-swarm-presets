@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Swarm presets">
+  <g fill="none" stroke="#247bbf" stroke-width="1.7" stroke-linecap="round">
+    <path d="M18 18 10.5 10.5"/>
+    <path d="M18 18 25.5 10.5"/>
+    <path d="M18 18 9.5 24"/>
+    <path d="M18 18 26.5 24"/>
+    <path d="M18 18v8.5"/>
+  </g>
+  <circle cx="18" cy="18" r="3.2" fill="#247bbf"/>
+  <g fill="#6fb0dc">
+    <circle cx="10.5" cy="10.5" r="2.4"/>
+    <circle cx="25.5" cy="10.5" r="2.4"/>
+    <circle cx="9.5" cy="24" r="2.4"/>
+    <circle cx="26.5" cy="24" r="2.4"/>
+    <circle cx="18" cy="26.5" r="2.4"/>
+  </g>
+</svg>
